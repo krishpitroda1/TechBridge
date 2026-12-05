@@ -197,7 +197,7 @@ export default function VenturesPage() {
 
                     <div className="mt-auto flex flex-col gap-2">
                       <Link
-                        href={`/ventures/${venture.slug}`}
+                        href={`/ventures/${venture.slug}/`}
                         className={`w-full py-2.5 ${c.btn} text-white text-sm font-semibold rounded-xl text-center transition-colors flex items-center justify-center gap-2`}
                       >
                         Explore {venture.name} <ArrowRight className="w-4 h-4" />

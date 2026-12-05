@@ -24,7 +24,7 @@ export default function ChitraBharatPage() {
         <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-orange-400 via-orange-500 to-orange-400" />
         <div className="container mx-auto px-4 sm:px-6 relative z-10 max-w-5xl">
           <Link
-            href="/ventures"
+            href="/ventures/"
             className="inline-flex items-center gap-2 text-orange-600 hover:text-orange-800 text-sm font-medium transition-colors mb-8"
           >
             <ArrowLeft className="w-4 h-4" /> Back to Ventures We Support
@@ -187,7 +187,7 @@ export default function ChitraBharatPage() {
                 advisory and network access to help it scale globally.
               </p>
               <Link
-                href="/ventures"
+                href="/ventures/"
                 className="text-xs font-semibold text-brand-red hover:underline flex items-center gap-1"
               >
                 View All Ventures <span>→</span>

@@ -27,7 +27,7 @@ export default function Footer() {
                         <ul className="space-y-2 text-sm text-gray-400">
                             <li><Link href="/#about" className="hover:text-brand-red transition-colors">About Us</Link></li>
                             {/* <li><Link href="/#products" className="hover:text-brand-red transition-colors">Products & Platforms</Link></li> */}
-                            <li><Link href="/ventures" className="hover:text-brand-red transition-colors">Ventures We Support</Link></li>
+                            <li><Link href="/ventures/" className="hover:text-brand-red transition-colors">Ventures We Support</Link></li>
                             <li><Link href="/#services" className="hover:text-brand-red transition-colors">Services</Link></li>
                             <li><Link href="/#industries" className="hover:text-brand-red transition-colors">Industries</Link></li>
                             <li><Link href="/#contact" className="hover:text-brand-red transition-colors">Contact</Link></li>
@@ -48,8 +48,8 @@ export default function Footer() {
                 <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
                     <p>&copy; {new Date().getFullYear()} TechBridge Advisory Partners Pvt. Ltd. All rights reserved.</p>
                     <div className="flex gap-4 mt-4 md:mt-0">
-                        <Link href="/privacy-policy" className="hover:text-brand-red transition-colors">Privacy Policy</Link>
-                        <Link href="/terms-conditions" className="hover:text-brand-red transition-colors">Terms of Service</Link>
+                        <Link href="/privacy-policy/" className="hover:text-brand-red transition-colors">Privacy Policy</Link>
+                        <Link href="/terms-conditions/" className="hover:text-brand-red transition-colors">Terms of Service</Link>
                     </div>
                 </div>
             </div>

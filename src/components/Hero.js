@@ -62,7 +62,7 @@ export default function Hero() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                        <a href="/ventures" className="px-8 py-4 bg-brand-red text-white font-medium rounded-full hover:bg-red-600 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        <a href="/ventures/" className="px-8 py-4 bg-brand-red text-white font-medium rounded-full hover:bg-red-600 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
                             Explore Ventures We Support
                         </a>
                         <a href="#about" className="px-8 py-4 bg-white text-brand-dark font-medium rounded-full border border-gray-200 hover:border-brand-red hover:text-brand-red transition-all shadow-sm">
