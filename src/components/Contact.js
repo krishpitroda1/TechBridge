@@ -8,7 +8,6 @@ export default function Contact() {
         lastName: "",
         email: "",
         company: "",
-        company: "",
         message: "",
         consent: false
     });
@@ -73,7 +72,7 @@ export default function Contact() {
                         </div>
 
                         <div className="mt-12 pt-6 border-t border-white/20">
-                            <div className="text-sm font-semibold">TechBridge</div>
+                            <div className="text-sm font-semibold">TechBridge Advisory Partners Pvt. Ltd.</div>
                             <div className="text-xs opacity-75">Technology Venture Studio & Digital Solutions</div>
                             <div className="text-xs opacity-60 mt-1">© {new Date().getFullYear()} All rights reserved</div>
                         </div>
@@ -161,7 +160,7 @@ export default function Contact() {
                                     className="mt-1 w-4 h-4 text-brand-red border-gray-300 rounded focus:ring-brand-red"
                                 />
                                 <label htmlFor="consent" className="text-xs text-gray-500 leading-tight">
-                                    By clicking this, you agree to disclose your personal information to TechBridge for contacting you via SMS, Email, RCS Messages, Calls and WhatsApp.
+                                    By clicking this, you agree to disclose your personal information to TechBridge Advisory Partners Pvt. Ltd. for contacting you via SMS, Email, RCS Messages, Calls and WhatsApp.
                                 </label>
                             </div>
 

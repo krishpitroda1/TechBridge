@@ -173,7 +173,7 @@ export default function ChitraBharatPage() {
             <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6">
               <h3 className="font-bold text-brand-dark mb-3 text-sm">Supported by TechBridge</h3>
               <p className="text-xs text-gray-500 leading-relaxed mb-4">
-                ChitraBharat is a creative venture backed by TechBridge Advisory Partners through strategic support,
+                ChitraBharat is a creative venture backed by TechBridge Advisory Partners Pvt. Ltd. through strategic support,
                 advisory and network access to help it scale globally.
               </p>
               <Link

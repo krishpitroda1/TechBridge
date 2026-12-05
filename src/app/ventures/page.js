@@ -103,7 +103,7 @@ export default function VenturesPage() {
         <div className="container mx-auto px-4 sm:px-6 relative z-10 text-center max-w-4xl">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red font-semibold text-xs uppercase tracking-wider mb-6">
             <Sparkles className="w-3.5 h-3.5" />
-            TechBridge Advisory Partners
+            TechBridge Advisory Partners Pvt. Ltd.
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6 leading-tight text-brand-dark">
@@ -117,7 +117,7 @@ export default function VenturesPage() {
 
           <div className="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 max-w-3xl mx-auto text-left shadow-sm">
             <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-              At TechBridge Advisory Partners, we believe that meaningful businesses are built by identifying
+              At TechBridge Advisory Partners Pvt. Ltd., we believe that meaningful businesses are built by identifying
               opportunities, embracing innovation and turning ideas into scalable solutions.
             </p>
             <p className="text-gray-600 leading-relaxed text-sm sm:text-base mt-4">

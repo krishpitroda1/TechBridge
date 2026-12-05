@@ -159,7 +159,7 @@ export default function CliniCallPage() {
             <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6">
               <h3 className="font-bold text-brand-dark mb-3 text-sm">Supported by TechBridge</h3>
               <p className="text-xs text-gray-500 leading-relaxed mb-4">
-                CliniCAll is one of the promising ventures backed by TechBridge Advisory Partners through strategic
+                CliniCAll is one of the promising ventures backed by TechBridge Advisory Partners Pvt. Ltd. through strategic
                 support, advisory and network access.
               </p>
               <Link

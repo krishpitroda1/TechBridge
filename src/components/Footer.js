@@ -12,12 +12,12 @@ export default function Footer() {
                     <div className="col-span-1 md:col-span-2">
                         <div className="flex items-center gap-2 mb-4">
                             {/* Logo or Text */}
-                            <span className="text-2xl font-bold tracking-tighter text-white">
-                                TechBridge
+                            <span className="text-xl sm:text-2xl font-bold tracking-tighter text-white">
+                                TechBridge Advisory Partners Pvt. Ltd.
                             </span>
                         </div>
                         <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
-                            A Technology Venture Studio and Digital Solutions Company. Building, incubating, and scaling market-defining platforms across SaaS, AI, MarTech, and MSME digital ecosystems.
+                            TechBridge Advisory Partners Pvt. Ltd. is a Technology Venture Studio and Digital Solutions Company — building, incubating, and scaling market-defining digital ventures and enterprise platforms.
                         </p>
                     </div>
 
@@ -26,7 +26,7 @@ export default function Footer() {
                         <h4 className="font-bold text-lg mb-4">Company</h4>
                         <ul className="space-y-2 text-sm text-gray-400">
                             <li><Link href="/#about" className="hover:text-brand-red transition-colors">About Us</Link></li>
-                            <li><Link href="/#products" className="hover:text-brand-red transition-colors">Products & Platforms</Link></li>
+                            {/* <li><Link href="/#products" className="hover:text-brand-red transition-colors">Products & Platforms</Link></li> */}
                             <li><Link href="/ventures" className="hover:text-brand-red transition-colors">Ventures We Support</Link></li>
                             <li><Link href="/#services" className="hover:text-brand-red transition-colors">Services</Link></li>
                             <li><Link href="/#industries" className="hover:text-brand-red transition-colors">Industries</Link></li>
@@ -46,7 +46,7 @@ export default function Footer() {
                 </div>
 
                 <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
-                    <p>&copy; {new Date().getFullYear()} TechBridge Advisory Partners. All rights reserved.</p>
+                    <p>&copy; {new Date().getFullYear()} TechBridge Advisory Partners Pvt. Ltd. All rights reserved.</p>
                     <div className="flex gap-4 mt-4 md:mt-0">
                         <Link href="/privacy-policy" className="hover:text-brand-red transition-colors">Privacy Policy</Link>
                         <Link href="/terms-conditions" className="hover:text-brand-red transition-colors">Terms of Service</Link>

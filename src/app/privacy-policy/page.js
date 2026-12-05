@@ -16,7 +16,7 @@ export default function PrivacyPolicy() {
                 <section className="space-y-4">
                     <h2 className="text-2xl font-semibold text-brand-red">Who are we</h2>
                     <p className="text-gray-300 leading-relaxed">
-                        TechBridge operates various products and services including messaging services (SMS, WhatsApp, Google RCS). This Privacy Policy outlines our practices regarding the collection, use, and disclosure of Personal Information across all our products and services.
+                        TechBridge Advisory Partners Pvt. Ltd. ("TechBridge") operates various products and services including messaging services (SMS, WhatsApp, Google RCS). This Privacy Policy outlines our practices regarding the collection, use, and disclosure of Personal Information across all our products and services.
                     </p>
                 </section>
 

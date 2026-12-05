@@ -164,7 +164,7 @@ export default function DataSandookPage() {
             <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6">
               <h3 className="font-bold text-brand-dark mb-3 text-sm">Supported by TechBridge</h3>
               <p className="text-xs text-gray-500 leading-relaxed mb-4">
-                DataSandook is a venture backed by TechBridge Advisory Partners, receiving strategic advisory,
+                DataSandook is a venture backed by TechBridge Advisory Partners Pvt. Ltd., receiving strategic advisory,
                 technology guidance and network support.
               </p>
               <Link

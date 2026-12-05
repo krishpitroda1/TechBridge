@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "TechBridge | Technology Venture Studio & Digital Solutions Company",
-  description: "A Technology Venture Studio and Digital Solutions Company. Building, incubating, and scaling proprietary platforms across Healthcare, MarTech, AI, CRM, and MSME Software.",
+  title: "TechBridge Advisory Partners Pvt. Ltd. | Technology Venture Studio & Digital Solutions",
+  description: "TechBridge Advisory Partners Pvt. Ltd. — A Technology Venture Studio and Digital Solutions Company. Building, incubating, and scaling digital ventures across Healthcare, Data Intelligence, and Creative Media.",
   icons: {
     icon: '/icon.jpeg?v=2',
   },

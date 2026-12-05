@@ -52,18 +52,18 @@ export default function Hero() {
                     transition={{ duration: 0.8 }}
                 >
                     <span className="inline-block py-1 px-4 rounded-full bg-red-100 text-brand-red font-semibold text-xs sm:text-sm tracking-wider uppercase mb-5">
-                        A Technology Venture Studio & Digital Solutions Company
+                        TechBridge Advisory Partners Pvt. Ltd.
                     </span>
                     <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-brand-dark leading-tight max-w-5xl mx-auto mb-6 text-balance">
                         Building High-Impact Products & Scaling <span className="text-brand-red">Digital Ventures</span>
                     </h1>
                     <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-10 text-balance leading-relaxed">
-                        Incubating innovative SaaS, AI, CPaaS, and consumer platforms, while partnering with ambitious businesses to engineer sustainable digital growth — backed by 30+ years of tech leadership.
+                        A Technology Venture Studio & Digital Solutions Company — incubating innovative SaaS, AI, CPaaS, and digital ventures while partnering with ambitious businesses to engineer sustainable growth, backed by 30+ years of tech leadership.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                        <a href="#products" className="px-8 py-4 bg-brand-red text-white font-medium rounded-full hover:bg-red-600 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
-                            Explore Products & Platforms
+                        <a href="/ventures" className="px-8 py-4 bg-brand-red text-white font-medium rounded-full hover:bg-red-600 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                            Explore Ventures We Support
                         </a>
                         <a href="#about" className="px-8 py-4 bg-white text-brand-dark font-medium rounded-full border border-gray-200 hover:border-brand-red hover:text-brand-red transition-all shadow-sm">
                             About Studio & Leadership

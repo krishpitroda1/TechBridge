@@ -25,10 +25,10 @@ export default function AboutUs() {
                         </h2>
                         <div className="space-y-4 text-gray-600 leading-relaxed">
                             <p>
-                                TechBridge is a technology venture studio and digital solutions enterprise. Backed by <strong className="text-brand-dark">30+ years of personal hands-on experience</strong> in technology architecture, telecom, digital infrastructure, and enterprise software, we build, incubate, and scale high-impact platforms.
+                                <strong className="text-brand-dark">TechBridge Advisory Partners Pvt. Ltd.</strong> is a technology venture studio and digital solutions enterprise. Backed by <strong className="text-brand-dark">30+ years of personal hands-on experience</strong> in technology architecture, telecom, digital infrastructure, and enterprise software, we build, incubate, and scale high-impact ventures.
                             </p>
                             <p>
-                                As a dual-engine venture studio, we both engineer our own proprietary SaaS and AI platforms — spanning healthcare, Indian creative media, B2B sales intelligence, CPaaS marketing, and MSME fintech — and partner with ambitious digital businesses across their full growth and scale lifecycle.
+                                As a dual-engine venture studio, we actively support promising digital businesses and emerging technology platforms while partnering with ambitious founders and enterprises across their full growth, advisory, and scale lifecycle.
                             </p>
                             <p className="border-l-4 border-brand-red pl-4 italic text-gray-800 font-medium">
                                 We combine 30+ years of seasoned technology leadership with agile venture incubation to turn bold digital concepts into market-leading reality.
@@ -41,8 +41,8 @@ export default function AboutUs() {
                                 <p className="text-xs sm:text-sm text-gray-500 font-medium">Years Personal Experience</p>
                             </div>
                             <div>
-                                <h4 className="font-bold text-3xl text-brand-red mb-1">8+</h4>
-                                <p className="text-xs sm:text-sm text-gray-500 font-medium">Proprietary Platforms</p>
+                                <h4 className="font-bold text-3xl text-brand-red mb-1">3+</h4>
+                                <p className="text-xs sm:text-sm text-gray-500 font-medium">Supported Ventures</p>
                             </div>
                             <div>
                                 <h4 className="font-bold text-3xl text-brand-dark mb-1">Global</h4>

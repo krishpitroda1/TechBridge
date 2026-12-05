@@ -14,9 +14,9 @@ export default function TermsAndConditions() {
                 </h1>
 
                 <section className="space-y-4">
-                    <h2 className="text-2xl font-semibold text-brand-red">Welcome to TechBridge</h2>
+                    <h2 className="text-2xl font-semibold text-brand-red">Welcome to TechBridge Advisory Partners Pvt. Ltd.</h2>
                     <p className="text-gray-300 leading-relaxed">
-                        These terms and conditions outline the rules and regulations for the use of TechBridge's website and services. By accessing this website and using our services, you agree to accept these terms and conditions. If you do not agree to all the terms and conditions stated on this page, please do not continue to use TechBridge.
+                        These terms and conditions outline the rules and regulations for the use of TechBridge Advisory Partners Pvt. Ltd.&apos;s ("TechBridge") website and services. By accessing this website and using our services, you agree to accept these terms and conditions. If you do not agree to all the terms and conditions stated on this page, please do not continue to use TechBridge.
                     </p>
                 </section>
 
@@ -27,7 +27,7 @@ export default function TermsAndConditions() {
                         <br />
                         “Client,” “You,” and “Your” refer to you, the person accessing this website and using our services in compliance with these terms.
                         <br />
-                        “The Company,” “We,” “Our,” and “Us” refer to TechBridge.
+                        “The Company,” “We,” “Our,” and “Us” refer to TechBridge Advisory Partners Pvt. Ltd.
                         <br />
                         “Party” refers to both the Client and ourselves.
                     </p>
