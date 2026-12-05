@@ -32,8 +32,12 @@ export default function CliniCallPage() {
           </Link>
 
           <div className="flex flex-col md:flex-row md:items-center gap-6 mb-8">
-            <div className="w-20 h-20 bg-sky-100 rounded-3xl flex items-center justify-center text-4xl shadow-lg ring-4 ring-sky-200 shrink-0">
-              🏥
+            <div className="w-56 h-24 bg-white rounded-2xl border border-sky-200 flex items-center justify-center p-3 shadow-md shrink-0">
+              <img
+                src="/ventures/clinicall.png"
+                alt="CliniCAll Logo"
+                className="w-full h-full object-contain"
+              />
             </div>
             <div>
               <span className="text-xs font-semibold uppercase tracking-wider text-sky-700 bg-sky-100 border border-sky-200 px-3 py-1 rounded-full">
@@ -125,8 +129,14 @@ export default function CliniCallPage() {
           <div className="space-y-6">
             {/* Platform Details — Light card */}
             <div className="bg-white border border-sky-200 rounded-2xl p-6 shadow-sm">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-8 h-8 bg-sky-100 rounded-lg flex items-center justify-center text-lg">🏥</div>
+              <div className="mb-4 pb-3 border-b border-gray-100">
+                <div className="w-full h-16 bg-gray-50/70 rounded-xl border border-gray-100 flex items-center justify-center p-2 mb-3">
+                  <img
+                    src="/ventures/clinicall.png"
+                    alt="CliniCAll Logo"
+                    className="w-full h-full object-contain"
+                  />
+                </div>
                 <h3 className="font-bold text-brand-dark">Platform Details</h3>
               </div>
               <div className="space-y-4 text-sm">

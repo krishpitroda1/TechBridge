@@ -14,7 +14,7 @@ const ventures = [
     website: "https://www.clinicall.online",
     category: "Healthcare Technology",
     color: "sky",
-    icon: "🏥",
+    logo: "/ventures/clinicall.png",
     highlights: [
       "Smart appointment & queue management",
       "Electronic Medical Records (EMR)",
@@ -31,7 +31,7 @@ const ventures = [
     website: "https://www.datasandook.com",
     category: "Data & Cloud Intelligence",
     color: "blue",
-    icon: "🗄️",
+    logo: "/ventures/datasandook.png",
     highlights: [
       "Cloud-based data repository",
       "Digital intelligence platform",
@@ -48,7 +48,7 @@ const ventures = [
     website: "https://www.chitrabharat.com",
     category: "Creative Media Platform",
     color: "orange",
-    icon: "🎨",
+    logo: "/ventures/chitrabharat.png",
     highlights: [
       "Indian stock photography",
       "High-quality video & cinematic footage",
@@ -168,8 +168,12 @@ export default function VenturesPage() {
                 >
                   {/* Card Header */}
                   <div className={`p-6 ${c.bg}`}>
-                    <div className={`w-14 h-14 ${c.icon} rounded-2xl flex items-center justify-center text-2xl mb-4 ring-4 ${c.ring}`}>
-                      {venture.icon}
+                    <div className={`w-full h-28 bg-white rounded-xl border ${c.border} shadow-sm flex items-center justify-center p-3 mb-4`}>
+                      <img
+                        src={venture.logo}
+                        alt={`${venture.name} Logo`}
+                        className="w-full h-full object-contain"
+                      />
                     </div>
                     <span className={`text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full ${c.badge}`}>
                       {venture.category}
